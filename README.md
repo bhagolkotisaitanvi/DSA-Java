@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0283-move-zeroes/) | Easy |
 | [0912-sort-an-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0912-sort-an-array/) | Medium |
@@ -19,6 +20,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Sorting
@@ -63,6 +65,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0009-palindrome-number/) | Easy |
+| [0189-rotate-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0189-rotate-array/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
