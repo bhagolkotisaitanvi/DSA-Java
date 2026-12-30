@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0283-move-zeroes/) | Easy |
@@ -92,4 +93,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->
