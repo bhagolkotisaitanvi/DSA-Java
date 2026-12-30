@@ -9,6 +9,7 @@
 | [0189-rotate-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0283-move-zeroes/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0912-sort-an-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0912-sort-an-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/1051-height-checker/) | Easy |
