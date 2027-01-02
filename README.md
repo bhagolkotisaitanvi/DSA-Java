@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0136-single-number/) | Easy |
+| [0169-majority-element](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0283-move-zeroes/) | Easy |
@@ -29,6 +30,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0242-valid-anagram/) | Easy |
 | [0912-sort-an-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0912-sort-an-array/) | Medium |
@@ -37,6 +39,7 @@
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0169-majority-element/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0912-sort-an-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0912-sort-an-array/) | Medium |
 | [1051-height-checker](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/1051-height-checker/) | Easy |
@@ -53,6 +56,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0001-two-sum/) | Easy |
+| [0169-majority-element](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -74,6 +78,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0169-majority-element/) | Easy |
 | [0912-sort-an-array](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0912-sort-an-array/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -99,4 +104,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0136-single-number/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/bhagolkotisaitanvi/DSA-Java/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
